@@ -1,0 +1,6 @@
+.env
+.agents/
+.codex/
+__pycache__/
+*.pyc
+pokemon_cache.json
